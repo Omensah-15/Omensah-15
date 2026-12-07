@@ -1,10 +1,14 @@
-# 👨‍💻 Mensah Obed
-**Software Engineer | Systems Engineer**
+# 👨‍💻 Obed Mensah
+
+**Software Engineer | Digital Infrastructure**
 
 ## About Me
-Software Engineer focused on building reliable software applications, backend systems, and digital infrastructure. Interested in system design, automation, data engineering, AI, and application security.
 
-I enjoy solving practical problems, building useful systems, and taking ideas from development to deployment.
+I build, deploy, and maintain software systems and digital infrastructure to solve real-world problems.
+
+My work spans backend development, system design, data engineering, applied AI, automation, and application security.
+
+I enjoy turning ideas into practical, reliable systems and continuously learning how technology works under the hood.
 
 ## Practical Experience
 
